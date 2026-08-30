@@ -1,3 +1,5 @@
+
+
 # Collaborative Cinematic VR Production Tool
 Production tool for VR artists and project managers, with focus on collaborative work for cinema, made in Unity.
 
@@ -43,7 +45,7 @@ Tools Used:
 ![Interaction](https://github.com/FilipePires98/CinematicVR-ProductionTool/blob/master/docs/GIFs/Interaction.gif)
 
 - UI: “hand-palette” style, follows hand, only appears when desired
-- Inventory: static objects, virtual virtual cameras, lighting
+- Inventory: static objects, virtual cameras, lighting
 
 ![Inventory](https://github.com/FilipePires98/CinematicVR-ProductionTool/blob/master/docs/GIFs/Inventory.gif)
 
@@ -85,4 +87,3 @@ Results:
 The authors of this repository are Filipe Pires and Isaac dos Anjos, and the project was developed for the Virtual and Augmented Reality Course of the Master's degree in Informatics Engineering of the University of Aveiro.
 
 For further information, please contact us at filipesnetopires@ua.pt.
-
